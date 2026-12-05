@@ -1,8 +1,8 @@
 <p align="left"><img src="./header.svg" alt="VPN Configs Black Lists" width="650" /></p>
 
-![Configs](https://img.shields.io/badge/working%20configs-469-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
+![Configs](https://img.shields.io/badge/working%20configs-468-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
 
-Updated: `2026-12-05 20:01 UTC`
+Updated: `2026-12-05 23:01 UTC`
 
 > Configs are **Base64 encoded subscription format** (VLESS, VMess, Trojan, Hysteria2). Sorted strictly by **Download Speed**.
 
@@ -49,7 +49,7 @@ https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top100-vless.txt
 
 Best Shadowsocks (SS) configs sorted strictly by **Download Speed** (isolated subscription):
 
-📄 **[top200-ss.txt](./top200-ss.txt)** (156 configs)
+📄 **[top200-ss.txt](./top200-ss.txt)** (157 configs)
 
 **Subscription URL:**
 ```
@@ -64,7 +64,7 @@ https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top200-ss.txt
 |----------|:---------:|:-------:|
 | VLESS | 10 | 374 |
 | VMESS | 4 | 40 |
-| TROJAN | 5 | 16 |
+| TROJAN | 5 | 15 |
 | HY2 | 5 | 39 |
 
 ---
