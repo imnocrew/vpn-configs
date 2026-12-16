@@ -2,7 +2,7 @@
 
 ![Configs](https://img.shields.io/badge/working%20configs-323-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
 
-Updated: `2026-12-16 11:01 UTC`
+Updated: `2026-12-16 14:01 UTC`
 
 > Configs are **Base64 encoded subscription format** (VLESS, VMess, Trojan, Hysteria2). Sorted strictly by **Download Speed**.
 
@@ -49,7 +49,7 @@ https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top100-vless.txt
 
 Best Shadowsocks (SS) configs sorted strictly by **Download Speed** (isolated subscription):
 
-📄 **[top200-ss.txt](./top200-ss.txt)** (160 configs)
+📄 **[top200-ss.txt](./top200-ss.txt)** (162 configs)
 
 **Subscription URL:**
 ```
