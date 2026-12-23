@@ -2,7 +2,7 @@
 
 ![Configs](https://img.shields.io/badge/working%20configs-471-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
 
-Updated: `2026-12-22 23:01 UTC`
+Updated: `2026-12-23 02:01 UTC`
 
 > Configs are **Base64 encoded subscription format** (VLESS, VMess, Trojan, Hysteria2). Sorted strictly by **Download Speed**.
 
@@ -62,8 +62,8 @@ https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top200-ss.txt
 
 | Protocol | Countries | Configs |
 |----------|:---------:|:-------:|
-| VLESS | 10 | 333 |
-| VMESS | 9 | 113 |
+| VLESS | 10 | 332 |
+| VMESS | 9 | 114 |
 | TROJAN | 3 | 7 |
 | HY2 | 4 | 18 |
 
