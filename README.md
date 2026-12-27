@@ -1,8 +1,8 @@
 <p align="left"><img src="./header.svg" alt="VPN Configs Black Lists" width="650" /></p>
 
-![Configs](https://img.shields.io/badge/working%20configs-469-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
+![Configs](https://img.shields.io/badge/working%20configs-464-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
 
-Updated: `2026-12-27 08:01 UTC`
+Updated: `2026-12-27 11:01 UTC`
 
 > Configs are **Base64 encoded subscription format** (VLESS, VMess, Trojan, Hysteria2). Sorted strictly by **Download Speed**.
 
@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top200.txt
 
 RU IP VPN
 
-📄 **[ru.txt](./ru.txt)** (52 configs)
+📄 **[ru.txt](./ru.txt)** (49 configs)
 
 **Subscription URL:**
 ```
@@ -62,10 +62,10 @@ https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top200-ss.txt
 
 | Protocol | Countries | Configs |
 |----------|:---------:|:-------:|
-| VLESS | 10 | 314 |
+| VLESS | 10 | 310 |
 | VMESS | 9 | 125 |
 | TROJAN | 3 | 7 |
-| HY2 | 5 | 23 |
+| HY2 | 5 | 22 |
 
 ---
 
