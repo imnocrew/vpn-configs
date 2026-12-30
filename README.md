@@ -2,7 +2,7 @@
 
 ![Configs](https://img.shields.io/badge/working%20configs-340-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
 
-Updated: `2026-12-30 20:01 UTC`
+Updated: `2026-12-30 23:01 UTC`
 
 > Configs are **Base64 encoded subscription format** (VLESS, VMess, Trojan, Hysteria2). Sorted strictly by **Download Speed**.
 
@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top200.txt
 
 RU IP VPN
 
-📄 **[ru.txt](./ru.txt)** (63 configs)
+📄 **[ru.txt](./ru.txt)** (64 configs)
 
 **Subscription URL:**
 ```
