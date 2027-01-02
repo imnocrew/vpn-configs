@@ -1,8 +1,8 @@
 <p align="left"><img src="./header.svg" alt="VPN Configs Black Lists" width="650" /></p>
 
-![Configs](https://img.shields.io/badge/working%20configs-316-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
+![Configs](https://img.shields.io/badge/working%20configs-315-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
 
-Updated: `2027-01-01 23:01 UTC`
+Updated: `2027-01-02 02:01 UTC`
 
 > Configs are **Base64 encoded subscription format** (VLESS, VMess, Trojan, Hysteria2). Sorted strictly by **Download Speed**.
 
@@ -63,7 +63,7 @@ https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top200-ss.txt
 | Protocol | Countries | Configs |
 |----------|:---------:|:-------:|
 | VLESS | 10 | 239 |
-| VMESS | 7 | 62 |
+| VMESS | 7 | 61 |
 | TROJAN | 1 | 3 |
 | HY2 | 4 | 12 |
 
