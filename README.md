@@ -2,7 +2,7 @@
 
 ![Configs](https://img.shields.io/badge/working%20configs-306-green) ![Top200](https://img.shields.io/badge/top200-speed_first-orange)
 
-Updated: `2027-01-02 14:01 UTC`
+Updated: `2027-01-02 17:01 UTC`
 
 > Configs are **Base64 encoded subscription format** (VLESS, VMess, Trojan, Hysteria2). Sorted strictly by **Download Speed**.
 
